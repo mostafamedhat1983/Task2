@@ -1,0 +1,10 @@
+CREATE DATABASE IF NOT EXISTS tasksdb;
+USE tasksdb;
+
+CREATE TABLE IF NOT EXISTS tasks (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  title VARCHAR(255) NOT NULL,
+  done TINYINT(1) NOT NULL DEFAULT 0
+);
+
+INSERT INTO tasks (title, done) VALUES ('Welcome task', 0), ('Learn Docker', 0);
